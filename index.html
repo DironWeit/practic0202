@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Банкистика</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/my/main.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playwrite+FR+Trad:wght@100..400&display=swap');
+  </style>
+</head>
+
+<body>
+  <!-- навигация -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img src="" alt="logo"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Переключатель навигации">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse " id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Главная</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Преимущество</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Виды вкладов</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Калькулятор</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">FAQ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Контакты</a>
+          </li>
+          
+        </ul>
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <!-- Кнопка-триггер модального окна -->
+          <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#openVklad">
+            Открыть вклад
+          </button>
+
+          <div class="modal fade" id="openVklad" tabindex="-1" aria-labelledby="exampleModalLabel"
+          aria-hidden="true">
+          <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h1 class="modal-title fs-5" id="exampleModalLabel">Заголовок модального окна</h1>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body">
+                  ...
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                  <button type="button" class="btn btn-primary">Сохранить изменения</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- навигация -->
+
+  <!-- Карусель -->
+  <div id="carouselExampleCaptions" class="carousel slide carousel-fade my-corusel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+  </div>
+  <div class="carousel-inner my-corusel">
+    <div class="carousel-item active">
+      <img src="img/1.svg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h2>Заголовок 1</h2>
+        <h5>Метка первого слайда</h5>
+        <button type="button" class="btn btn-outline-success">Подробнее</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="img/2.svg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h2>Заголовок 2</h2>
+        <h5>Метка второго слайда</h5>
+        <button type="button" class="btn btn-outline-success">Подробнее</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="img/3.svg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h2>Заголовок 3</h2>
+        <h5>Метка третьего слайда</h5>
+        <button type="button" class="btn btn-outline-success">Подробнее</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="img/4.svg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h2>Заголовок 4</h2>
+        <h5>Метка четвертого слайда</h5>
+        <button type="button" class="btn btn-outline-success">Подробнее</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="img/5.svg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h2>Заголовок 5</h2>
+        <h5>Метка пятого слайда</h5>
+        <button type="button" class="btn btn-outline-success">Подробнее</button>
+      </div>
+    </div>
+
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Предыдущий</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Следующий</span>
+  </button>
+</div>
+  <!-- Карусель -->
+
+
+  <script src="js/bootstrap.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,14 @@
+/* карусель */
+.my-corusel {
+  padding: 0;
+}
+
+.my-corusel .carousel-item {
+  display: flex;
+  max-height: 800px;
+}
+
+.my-corusel .carousel-item img {
+  object-fit: cover;
+}
+/* карусель */
