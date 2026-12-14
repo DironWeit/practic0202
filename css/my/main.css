@@ -3,7 +3,13 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
 
+section[id] {
+  scroll-margin-top: 20px;
+}
 
 .my-corusel .carousel-item {
   display: flex;

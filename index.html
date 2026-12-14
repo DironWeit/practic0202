@@ -16,7 +16,7 @@
   <!-- навигация -->
   <nav class="navbar navbar-expand-lg bg-body-tertiary">
     <div class="container-fluid">
-      <a class="navbar-brand" href="#"><img src="" alt="logo"></a>
+      <a class="navbar-brand fw-bold" href="#home">Банкистика</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
         aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Переключатель навигации">
         <span class="navbar-toggler-icon"></span>
@@ -24,24 +24,23 @@
       <div class="collapse navbar-collapse " id="navbarSupportedContent">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Главная</a>
+            <a class="nav-link" href="#home">Главная</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Преимущество</a>
+            <a class="nav-link" href="#advantages">Преимущества</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Виды вкладов</a>
+            <a class="nav-link" href="#deposits">Виды вкладов</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Калькулятор</a>
+            <a class="nav-link" href="#calculator">Калькулятор</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">FAQ</a>
+            <a class="nav-link" href="#faq">FAQ</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Контакты</a>
+            <a class="nav-link" href="#contacts">Контакты</a>
           </li>
-
         </ul>
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
           <!-- Кнопка-триггер модального окна -->
@@ -49,25 +48,53 @@
             Открыть вклад
           </button>
 
-          <div class="modal fade" id="openVklad" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+          <!-- Модальное окно заявки -->
+          <div class="modal fade" id="openVklad" tabindex="-1" aria-labelledby="openVkladLabel" aria-hidden="true">
             <div class="modal-dialog">
               <div class="modal-content">
                 <div class="modal-header">
-                  <h1 class="modal-title fs-5" id="exampleModalLabel">Заголовок модального окна</h1>
+                  <h1 class="modal-title fs-5" id="openVkladLabel">Заявка на открытие вклада</h1>
                   <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
                 </div>
                 <div class="modal-body">
-                  ...
+                  <form>
+                    <div class="mb-3">
+                      <label for="modalName" class="form-label">Ваше имя</label>
+                      <input type="text" class="form-control" id="modalName" placeholder="Иван Иванов" required>
+                    </div>
+                    <div class="mb-3">
+                      <label for="modalPhone" class="form-label">Телефон</label>
+                      <input type="tel" class="form-control" id="modalPhone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    <div class="mb-3">
+                      <label for="modalType" class="form-label">Тип вклада</label>
+                      <select class="form-select" id="modalType">
+                        <option selected>Классический</option>
+                        <option>Накопительный</option>
+                        <option>Премиум</option>
+                      </select>
+                    </div>
+                    <div class="mb-3">
+                      <label for="modalSum" class="form-label">Сумма вклада, ₽</label>
+                      <input type="number" class="form-control" id="modalSum" min="1000" step="1000"
+                        placeholder="100000">
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="modalAgree" required>
+                      <label class="form-check-label" for="modalAgree">
+                        Согласен с политикой конфиденциальности
+                      </label>
+                    </div>
+                  </form>
                 </div>
                 <div class="modal-footer">
                   <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
-                  <button type="button" class="btn btn-primary">Сохранить изменения</button>
+                  <button type="button" class="btn btn-primary">Отправить заявку</button>
                 </div>
               </div>
             </div>
           </div>
-
-
+          <!-- Модальное окно заявки -->
         </ul>
       </div>
     </div>
@@ -92,45 +119,45 @@
       <div class="carousel-item active">
         <img src="img/1.svg" class="d-block w-100" alt="...">
         <div class="carousel-caption d-none d-md-block">
-          <h2>Заголовок 1</h2>
-          <h5>Метка первого слайда</h5>
-          <button type="button" class="btn btn-outline-success">Подробнее</button>
+          <h2>Вклад «Выгодный старт»</h2>
+          <h5>Ставка до 16% годовых для новых клиентов</h5>
+          <a href="#deposits" class="btn btn-outline-success">Подробнее</a>
         </div>
       </div>
 
       <div class="carousel-item">
         <img src="img/2.svg" class="d-block w-100" alt="...">
         <div class="carousel-caption d-none d-md-block">
-          <h2>Заголовок 2</h2>
-          <h5>Метка второго слайда</h5>
-          <button type="button" class="btn btn-outline-success">Подробнее</button>
+          <h2>Акция месяца</h2>
+          <h5>+1% к ставке при открытии вклада онлайн</h5>
+          <a href="#deposits" class="btn btn-outline-success">Подробнее</a>
         </div>
       </div>
 
       <div class="carousel-item">
         <img src="img/3.svg" class="d-block w-100" alt="...">
         <div class="carousel-caption d-none d-md-block">
-          <h2>Заголовок 3</h2>
-          <h5>Метка третьего слайда</h5>
-          <button type="button" class="btn btn-outline-success">Подробнее</button>
+          <h2>Капитализация процентов</h2>
+          <h5>Начисляем проценты каждый месяц и прибавляем к вкладу</h5>
+          <a href="#calculator" class="btn btn-outline-success">Подробнее</a>
         </div>
       </div>
 
       <div class="carousel-item">
         <img src="img/4.svg" class="d-block w-100" alt="...">
         <div class="carousel-caption d-none d-md-block">
-          <h2>Заголовок 4</h2>
-          <h5>Метка четвертого слайда</h5>
-          <button type="button" class="btn btn-outline-success">Подробнее</button>
+          <h2>Премиум-вклад</h2>
+          <h5>Повышенная ставка до 18% и персональный менеджер</h5>
+          <a href="#deposits" class="btn btn-outline-success">Подробнее</a>
         </div>
       </div>
 
       <div class="carousel-item">
         <img src="img/5.svg" class="d-block w-100" alt="...">
         <div class="carousel-caption d-none d-md-block">
-          <h2>Заголовок 5</h2>
-          <h5>Метка пятого слайда</h5>
-          <button type="button" class="btn btn-outline-success">Подробнее</button>
+          <h2>Онлайн-открытие</h2>
+          <h5>Оформите вклад за 5 минут без визита в отделение</h5>
+          <a href="#contacts" class="btn btn-outline-success">Подробнее</a>
         </div>
       </div>
 
@@ -147,219 +174,392 @@
   <!-- Карусель -->
 
 
-  <!--TODO О банке -->
+  <!-- О банке -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <img src="img/1.svg" class="img-fluid rounded" alt="О банке «Банкистика»">
+        </div>
+        <div class="col-lg-6">
+          <h2>О банке «Банкистика»</h2>
+          <p>
+            «Банкистика» — надёжный банк, которому доверяют более миллиона клиентов по всей России.
+            Мы предлагаем выгодные вклады с прозрачными условиями, онлайн-управление счетами
+            и индивидуальный подход к каждому вкладчику. Все средства застрахованы государством.
+            Открывайте вклад онлайн за несколько минут и получайте стабильный доход без лишних хлопот.
+          </p>
+        </div>
+      </div>
 
+      <div class="row text-center mt-5 g-4">
+        <div class="col-md-4">
+          <div class="p-3 border rounded">
+            <h3 class="text-primary">25 лет</h3>
+            <p class="mb-0">на рынке банковских услуг</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3 border rounded">
+            <h3 class="text-primary">1 200 000+</h3>
+            <p class="mb-0">клиентов доверяют нам</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3 border rounded">
+            <h3 class="text-primary">340</h3>
+            <p class="mb-0">филиалов по всей России</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
   <!-- О банке -->
 
 
   <!-- Преимущества (Cards) -->
+  <section id="advantages" class="py-5 bg-body-tertiary">
+    <div class="container">
+      <h2 class="text-center mb-4">Преимущества вкладов</h2>
+      <div class="row g-4">
+        <div class="col-lg-3 col-sm-6">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <i class="bi bi-shield-check fs-1 text-primary"></i>
+              <h5 class="card-title mt-3">Надёжность</h5>
+              <p class="card-text">Банк работает с 2001 года и имеет лицензию ЦБ РФ. Ваши средства под защитой закона.
+              </p>
+            </div>
+          </div>
+        </div>
 
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-4 col-sm-6">
-        <div class="card" style="width: 18rem;">
-          <img src="..." class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Заголовок карточки</h5>
-            <p class="card-text">Небольшой пример текста, который должен основываться на названии карточки и составлять
-              основную часть содержимого карты.</p>
-            <a href="#" class="btn btn-primary">Перейти куда-нибудь</a>
+        <div class="col-lg-3 col-sm-6">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <i class="bi bi-sliders fs-1 text-primary"></i>
+              <h5 class="card-title mt-3">Гибкие условия</h5>
+              <p class="card-text">Выбирайте срок, сумму и тип начисления процентов под свои цели и возможности.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-sm-6">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <i class="bi bi-phone fs-1 text-primary"></i>
+              <h5 class="card-title mt-3">Онлайн-управление</h5>
+              <p class="card-text">Пополняйте вклад, проверяйте баланс и оформляйте документы в личном кабинете.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-sm-6">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <i class="bi bi-piggy-bank fs-1 text-primary"></i>
+              <h5 class="card-title mt-3">Защита вкладов</h5>
+              <p class="card-text">Вклады застрахованы государством на сумму до 1,4 млн рублей в соответствии с законом.
+              </p>
+            </div>
           </div>
         </div>
       </div>
-
-      <div class="col-lg-4 col-sm-6">
-        <div class="card" style="width: 18rem;">
-          <img src="..." class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Заголовок карточки</h5>
-            <p class="card-text">Небольшой пример текста, который должен основываться на названии карточки и составлять
-              основную часть содержимого карты.</p>
-            <a href="#" class="btn btn-primary">Перейти куда-нибудь</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-lg-4 col-sm-6">
-        <div class="card" style="width: 18rem;">
-          <img src="..." class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Заголовок карточки</h5>
-            <p class="card-text">Небольшой пример текста, который должен основываться на названии карточки и составлять
-              основную часть содержимого карты.</p>
-            <a href="#" class="btn btn-primary">Перейти куда-нибудь</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-lg-4 col-sm-6">
-        <div class="card" style="width: 18rem;">
-          <img src="..." class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Заголовок карточки</h5>
-            <p class="card-text">Небольшой пример текста, который должен основываться на названии карточки и составлять
-              основную часть содержимого карты.</p>
-            <a href="#" class="btn btn-primary">Перейти куда-нибудь</a>
-          </div>
-        </div>
-      </div>
-
     </div>
-  </div>
+  </section>
   <!-- Преимущества (Cards) -->
 
 
-  <!-- TODO Виды вкладов (Tabs) -->
-  <div class="container text-center  col-lg-4">
-
-    <ul class="nav text-center">
-      <li class="nav-item">
-        <a class="nav-link active" aria-current="page" href="#">Описание</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#">Процентная ставка</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#">Минимальная сумма</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#">Открыть</a>
-      </li>
-    </ul>
-  </div>
   <!-- Виды вкладов (Tabs) -->
+  <section id="deposits" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Виды вкладов</h2>
 
+      <ul class="nav nav-pills justify-content-center mb-4" id="depositsTab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="classic-tab" data-bs-toggle="pill" data-bs-target="#classic" type="button"
+            role="tab" aria-controls="classic" aria-selected="true">Классический</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="saving-tab" data-bs-toggle="pill" data-bs-target="#saving" type="button"
+            role="tab" aria-controls="saving" aria-selected="false">Накопительный</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="premium-tab" data-bs-toggle="pill" data-bs-target="#premium" type="button"
+            role="tab" aria-controls="premium" aria-selected="false">Премиум</button>
+        </li>
+      </ul>
 
-  <!-- TODO Калькулятор доходности (форма без расчётов)-->
-
-  <!--Калькулятор доходности (форма без расчётов)-->
-
-
-  <!--FAQ-->
-  <div class="container text-center col-lg-6">
-
-    <div class="accordion" id="accordionExample">
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
-            aria-expanded="true" aria-controls="collapseOne">
-            Элемент аккордеона #1
-          </button>
-        </h2>
-        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
-          <div class="accordion-body">
-            <strong>Это тело аккордеона первого элемента.</strong> Оно отображается по умолчанию, пока плагин
-            свертывания не добавит соответствующие классы, которые мы используем для стилизации каждого элемента. Эти
-            классы управляют общим внешним видом, а также отображением и скрытием с помощью переходов CSS. Вы можете
-            изменить все это с помощью собственного CSS или переопределить наши переменные по умолчанию. Также стоит
-            отметить, что практически любой HTML может быть помещен в <code>.accordion-body</code>, хотя переход
-            ограничивает переполнение.
+      <div class="tab-content" id="depositsTabContent">
+        <div class="tab-pane fade show active" id="classic" role="tabpanel" aria-labelledby="classic-tab">
+          <div class="card mx-auto" style="max-width: 640px;">
+            <div class="card-body">
+              <h4 class="card-title">Классический</h4>
+              <p class="card-text">Надёжный вклад с фиксированной ставкой на весь срок. Проценты выплачиваются в конце
+                срока.</p>
+              <p class="mb-1"><strong>Процентная ставка:</strong> 14,5% годовых</p>
+              <p><strong>Минимальная сумма:</strong> 10 000 ₽</p>
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                data-bs-target="#openVklad">Открыть</button>
+            </div>
           </div>
         </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-            Элемент аккордеона #2
-          </button>
-        </h2>
-        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-          <div class="accordion-body">
-            <strong>Это тело аккордеона второго элемента.</strong> По умолчанию он скрыт, пока плагин свертывания не
-            добавит соответствующие классы, которые мы используем для стилизации каждого элемента. Эти классы управляют
-            общим внешним видом, а также отображением и скрытием с помощью переходов CSS. Вы можете изменить все это с
-            помощью собственного CSS или переопределить наши переменные по умолчанию. Также стоит отметить, что
-            практически любой HTML может быть помещен в <code>.accordion-body</code>, хотя переход ограничивает
-            переполнение.
+
+        <div class="tab-pane fade" id="saving" role="tabpanel" aria-labelledby="saving-tab">
+          <div class="card mx-auto" style="max-width: 640px;">
+            <div class="card-body">
+              <h4 class="card-title">Накопительный</h4>
+              <p class="card-text">Вклад с возможностью пополнения и частичного снятия. Проценты капитализируются каждый
+                месяц.</p>
+              <p class="mb-1"><strong>Процентная ставка:</strong> 13,8% годовых</p>
+              <p><strong>Минимальная сумма:</strong> 5 000 ₽</p>
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                data-bs-target="#openVklad">Открыть</button>
+            </div>
           </div>
         </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-            Элемент аккордеона #3
-          </button>
-        </h2>
-        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-          <div class="accordion-body">
-            <strong>Это тело аккордеона третьего элемента.</strong> По умолчанию оно скрыто, пока плагин свертывания не
-            добавит соответствующие классы, которые мы используем для стилизации каждого элемента. Эти классы управляют
-            общим внешним видом, а также отображением и скрытием с помощью переходов CSS. Вы можете изменить все это с
-            помощью собственного CSS или переопределить наши переменные по умолчанию. Также стоит отметить, что
-            практически любой HTML может быть помещен в <code>.accordion-body</code>, хотя переход ограничивает
-            переполнение.
-          </div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4"
-            aria-expanded="false" aria-controls="collapseThree">
-            Элемент аккордеона #4
-          </button>
-        </h2>
-        <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-          <div class="accordion-body">
-            <strong>Это тело аккордеона третьего элемента.</strong> По умолчанию оно скрыто, пока плагин свертывания не
-            добавит соответствующие классы, которые мы используем для стилизации каждого элемента. Эти классы управляют
-            общим внешним видом, а также отображением и скрытием с помощью переходов CSS. Вы можете изменить все это с
-            помощью собственного CSS или переопределить наши переменные по умолчанию. Также стоит отметить, что
-            практически любой HTML может быть помещен в <code>.accordion-body</code>, хотя переход ограничивает
-            переполнение.
-          </div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5"
-            aria-expanded="false" aria-controls="collapseThree">
-            Элемент аккордеона #5
-          </button>
-        </h2>
-        <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-          <div class="accordion-body">
-            <strong>Это тело аккордеона третьего элемента.</strong> По умолчанию оно скрыто, пока плагин свертывания не
-            добавит соответствующие классы, которые мы используем для стилизации каждого элемента. Эти классы управляют
-            общим внешним видом, а также отображением и скрытием с помощью переходов CSS. Вы можете изменить все это с
-            помощью собственного CSS или переопределить наши переменные по умолчанию. Также стоит отметить, что
-            практически любой HTML может быть помещен в <code>.accordion-body</code>, хотя переход ограничивает
-            переполнение.
-          </div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6"
-            aria-expanded="false" aria-controls="collapseThree">
-            Элемент аккордеона #6
-          </button>
-        </h2>
-        <div id="collapse6" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-          <div class="accordion-body">
-            <strong>Это тело аккордеона третьего элемента.</strong> По умолчанию оно скрыто, пока плагин свертывания не
-            добавит соответствующие классы, которые мы используем для стилизации каждого элемента. Эти классы управляют
-            общим внешним видом, а также отображением и скрытием с помощью переходов CSS. Вы можете изменить все это с
-            помощью собственного CSS или переопределить наши переменные по умолчанию. Также стоит отметить, что
-            практически любой HTML может быть помещен в <code>.accordion-body</code>, хотя переход ограничивает
-            переполнение.
+
+        <div class="tab-pane fade" id="premium" role="tabpanel" aria-labelledby="premium-tab">
+          <div class="card mx-auto" style="max-width: 640px;">
+            <div class="card-body">
+              <h4 class="card-title">Премиум</h4>
+              <p class="card-text">Максимальная ставка, персональный менеджер и приоритетное обслуживание в отделении.
+              </p>
+              <p class="mb-1"><strong>Процентная ставка:</strong> 16% годовых</p>
+              <p><strong>Минимальная сумма:</strong> 1 000 000 ₽</p>
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                data-bs-target="#openVklad">Открыть</button>
+            </div>
           </div>
         </div>
       </div>
     </div>
-  </div>
-  <!--FAQ-->
+  </section>
+  <!-- Виды вкладов (Tabs) -->
 
 
-  <!--Контакты-->
+  <!-- Калькулятор доходности (форма без расчётов) -->
+  <section id="calculator" class="py-5 bg-body-tertiary">
+    <div class="container">
+      <h2 class="text-center mb-4">Калькулятор доходности</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-6">
+          <form class="p-4 border rounded bg-white">
+            <div class="mb-3">
+              <label for="calcSum" class="form-label">Сумма вклада, ₽</label>
+              <input type="number" class="form-control" id="calcSum" min="1000" step="1000" placeholder="Введите сумму"
+                required>
+            </div>
+            <div class="mb-3">
+              <label for="calcTerm" class="form-label">Срок вклада</label>
+              <select class="form-select" id="calcTerm">
+                <option value="3">3 месяца</option>
+                <option value="6">6 месяцев</option>
+                <option value="12" selected>12 месяцев</option>
+                <option value="24">24 месяца</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="calcType" class="form-label">Тип вклада</label>
+              <select class="form-select" id="calcType">
+                <option value="classic" selected>Классический</option>
+                <option value="saving">Накопительный</option>
+                <option value="premium">Премиум</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="calcRate" class="form-label">Процентная ставка, %</label>
+              <input type="number" class="form-control" id="calcRate" step="0.1" min="0" placeholder="Например, 14,5"
+                required>
+            </div>
 
-  <!--Контакты-->
+            <div class="alert alert-info" role="alert">
+              Результат будет рассчитан менеджером банка
+            </div>
+
+            <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#openVklad">
+              Отправить параметры
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Калькулятор доходности (форма без расчётов) -->
 
 
-  <!--Футер-->
+  <!-- FAQ -->
+  <section id="faq" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Частые вопросы</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                  aria-expanded="true" aria-controls="collapseOne">
+                  Как открыть вклад онлайн?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Нажмите кнопку «Открыть вклад», заполните заявку — менеджер свяжется с вами и поможет оформить договор
+                  дистанционно.
+                </div>
+              </div>
+            </div>
 
-  <!--Футер-->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  Какой минимальный срок вклада?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Минимальный срок — 3 месяца. Также доступны вклады на 6, 12 и 24 месяца.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  Что такое капитализация процентов?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Это прибавление начисленных процентов к сумме вклада. На следующем периоде проценты начисляются уже на
+                  увеличенную сумму.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                  Можно ли пополнять вклад?
+                </button>
+              </h2>
+              <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Да, вклады «Накопительный» и «Премиум» можно пополнять в любое время через личный кабинет или в
+                  отделении банка.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                  Застрахованы ли вклады?
+                </button>
+              </h2>
+              <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Да. Вклады застрахованы государством на сумму до 1,4 млн рублей в одном банке.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
+                  Можно ли снять деньги досрочно?
+                </button>
+              </h2>
+              <div id="collapse6" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Да, но при досрочном закрытии проценты пересчитываются по ставке «до востребования». Условия уточняйте
+                  у менеджера.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
+                  Как рассчитывается доходность вклада?
+                </button>
+              </h2>
+              <div id="collapse7" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Отправьте параметры через калькулятор — менеджер банка рассчитает точную доходность с учётом суммы,
+                  срока и ставки.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- FAQ -->
+
+
+  <!-- Контакты -->
+  <section id="contacts" class="py-5 bg-body-tertiary">
+    <div class="container">
+      <h2 class="text-center mb-4">Контакты</h2>
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <h5><i class="bi bi-geo-alt text-primary"></i> Адрес</h5>
+          <p>г. Нижний Новгород, ул. Зеленая, д. 13</p>
+
+          <h5><i class="bi bi-telephone text-primary"></i> Телефон</h5>
+          <p><a href="tel:+78005553535">+7  999 999-99-99</a></p>
+
+          <h5><i class="bi bi-envelope text-primary"></i> Email</h5>
+          <p><a href="mailto:info@bankistika.ru">info@bankistika.ru</a></p>
+
+          <h5><i class="bi bi-clock text-primary"></i> Режим работы</h5>
+          <p>Пн–Пт: 9:00–19:00, Сб: 10:00–16:00</p>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="ratio ratio-16x9 rounded overflow-hidden">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?um=constructor%3Ae13c6a7eb36669adfdb3b7c226ec321252c363ff1c6ee46681ac7dab6c384258&amp;source=constructor"
+              width="749" height="419" frameborder="0"></iframe>
+          </div>
+          <p class="small text-muted mt-2">Если карта не отображается — замените ссылку в src на код из конструктора
+            Яндекс.Карт.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Контакты -->
+
+
+  <!-- Футер -->
+  <footer class="bg-dark text-light py-4">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-4">
+          <span class="fs-5 fw-bold">Банкистика</span>
+          <p class="mb-0 small text-secondary">Банк, которому доверяют</p>
+        </div>
+        <div class="col-md-4 text-md-center">
+          <a href="#" class="text-light text-decoration-none me-3">ВКонтакте</a>
+          <a href="#" class="text-light text-decoration-none me-3">MAX</a>
+          <a href="#" class="text-light text-decoration-none">Одноклассники</a>
+        </div>
+        <div class="col-md-4 text-md-end small">
+          <a href="#" class="text-light text-decoration-none d-block">Политика конфиденциальности</a>
+          <a href="mailto:info@bankistika.ru" class="text-light text-decoration-none">info@bankistika.ru</a>
+          <div class="text-secondary mt-1">© 2026 Банкистика. Все права защищены.</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- Футер -->
 
   <script src="js/bootstrap.min.js"></script>
 </body>
