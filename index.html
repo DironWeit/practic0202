@@ -42,60 +42,14 @@
             <a class="nav-link" href="#contacts">Контакты</a>
           </li>
         </ul>
-        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <div class="ms-auto mt-2 mt-lg-0">
           <!-- Кнопка-триггер модального окна -->
           <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#openVklad">
             Открыть вклад
           </button>
+        </div>
 
-          <!-- Модальное окно заявки -->
-          <div class="modal fade" id="openVklad" tabindex="-1" aria-labelledby="openVkladLabel" aria-hidden="true">
-            <div class="modal-dialog">
-              <div class="modal-content">
-                <div class="modal-header">
-                  <h1 class="modal-title fs-5" id="openVkladLabel">Заявка на открытие вклада</h1>
-                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
-                </div>
-                <div class="modal-body">
-                  <form>
-                    <div class="mb-3">
-                      <label for="modalName" class="form-label">Ваше имя</label>
-                      <input type="text" class="form-control" id="modalName" placeholder="Иван Иванов" required>
-                    </div>
-                    <div class="mb-3">
-                      <label for="modalPhone" class="form-label">Телефон</label>
-                      <input type="tel" class="form-control" id="modalPhone" placeholder="+7 (___) ___-__-__" required>
-                    </div>
-                    <div class="mb-3">
-                      <label for="modalType" class="form-label">Тип вклада</label>
-                      <select class="form-select" id="modalType">
-                        <option selected>Классический</option>
-                        <option>Накопительный</option>
-                        <option>Премиум</option>
-                      </select>
-                    </div>
-                    <div class="mb-3">
-                      <label for="modalSum" class="form-label">Сумма вклада, ₽</label>
-                      <input type="number" class="form-control" id="modalSum" min="1000" step="1000"
-                        placeholder="100000">
-                    </div>
-                    <div class="form-check">
-                      <input class="form-check-input" type="checkbox" id="modalAgree" required>
-                      <label class="form-check-label" for="modalAgree">
-                        Согласен с политикой конфиденциальности
-                      </label>
-                    </div>
-                  </form>
-                </div>
-                <div class="modal-footer">
-                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
-                  <button type="button" class="btn btn-primary">Отправить заявку</button>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- Модальное окно заявки -->
-        </ul>
+
       </div>
     </div>
   </nav>
@@ -159,17 +113,17 @@
           <h5>Оформите вклад за 5 минут без визита в отделение</h5>
           <a href="#contacts" class="btn btn-outline-success">Подробнее</a>
         </div>-->
-      </div>
-
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Предыдущий</span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-      <span class="carousel-control-next-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Следующий</span>
-    </button>
+
+  <!--</div>-->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Предыдущий</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Следующий</span>
+  </button>
   </div>
   <!-- Карусель -->
 
@@ -514,7 +468,7 @@
           <p>г. Нижний Новгород, ул. Зеленая, д. 13</p>
 
           <h5><i class="bi bi-telephone text-primary"></i> Телефон</h5>
-          <p><a href="tel:+78005553535">+7  999 999-99-99</a></p>
+          <p><a href="tel:+78005553535">+7 999 999-99-99</a></p>
 
           <h5><i class="bi bi-envelope text-primary"></i> Email</h5>
           <p><a href="mailto:info@bankistika.ru">info@bankistika.ru</a></p>
@@ -558,6 +512,55 @@
     </div>
   </footer>
   <!-- Футер -->
+
+        <!-- Модальное окно заявки -->
+        <div class="modal fade" id="openVklad" tabindex="-1" aria-labelledby="openVkladLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="openVkladLabel">Заявка на открытие вклада</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+              </div>
+              <div class="modal-body">
+                <form>
+                  <div class="mb-3">
+                    <label for="modalName" class="form-label">Ваше имя</label>
+                    <input type="text" class="form-control" id="modalName" placeholder="Иван Иванов" required>
+                  </div>
+                  <div class="mb-3">
+                    <label for="modalPhone" class="form-label">Телефон</label>
+                    <input type="tel" class="form-control" id="modalPhone" placeholder="+7 (___) ___-__-__" required>
+                  </div>
+                  <div class="mb-3">
+                    <label for="modalType" class="form-label">Тип вклада</label>
+                    <select class="form-select" id="modalType">
+                      <option selected>Классический</option>
+                      <option>Накопительный</option>
+                      <option>Премиум</option>
+                    </select>
+                  </div>
+                  <div class="mb-3">
+                    <label for="modalSum" class="form-label">Сумма вклада, ₽</label>
+                    <input type="number" class="form-control" id="modalSum" min="1000" step="1000" placeholder="100000">
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="modalAgree" required>
+                    <label class="form-check-label" for="modalAgree">
+                      Согласен с политикой конфиденциальности
+                    </label>
+                  </div>
+                </form>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                <button type="button" class="btn btn-primary">Отправить заявку</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Модальное окно заявки -->
+
+<a href="#" id="scrollTopBtn" class="btn btn-primary rounded-circle position-fixed bottom-0 end-0 m-3 d-flex align-items-center justify-content-center scroll-top-btn" aria-label="Наверх">↑</a>
 
   <script src="js/bootstrap.min.js"></script>
 </body>
